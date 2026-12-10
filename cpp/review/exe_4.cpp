@@ -138,8 +138,11 @@ int main()
         auto kid = std::make_shared<FamilyLife::Child>("Bob", house);
 
         std::cout << "House ownership count: " << house.use_count() << "\n";
+        // Set shared strong child for mom
         mom->set_child(kid);
+        // Set weak shared reference of child for mom
         kid->set_parent(mom);
+        // If parent present then work with it or if it is null do not use it
         kid->call_parent();
     }
 
