@@ -1,3 +1,7 @@
+/**
+ * In memory parking system with passes and limited space
+ */
+
 #include <iostream>
 #include <string>
 #include <unordered_map>
